@@ -1,0 +1,27 @@
+name: CI gate
+
+on:
+  workflow_call:
+    inputs:
+      results:
+        description: JSON array of required job results
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  gate:
+    name: Required checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require every job to succeed
+        env:
+          RESULTS: ${{ inputs.results }}
+        run: |
+          jq -se '
+            if length != 1 or (.[0] | type != "array" or length == 0) then
+              error("Expected a non-empty array of job results")
+            elif all(.[0][]; . == "success") then "All required jobs passed"
+            else error("Required jobs did not pass. Results: \(.[0])") end
+          ' <<< "$RESULTS"
