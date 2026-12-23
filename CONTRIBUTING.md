@@ -1,43 +1,24 @@
-# Contributing
+# Contributing to hndrs
 
-## Issues
+Thanks for helping out. Start in the repository for the project you use.
+Check its README for build instructions and search existing issues for related work.
 
-Issues are very valuable to this project.
+## Open an issue
 
-* Ideas are a valuable source of contributions others can make
-* Problems show where this project is lacking
-* With a question you show where contributors can improve the user experience
+Use **Bug report** for a problem you can reproduce. For a question or idea,
+open a blank issue and describe what you’re trying to do and where you got stuck.
 
-Thank you for creating them.
+For possible vulnerabilities, follow the [security policy](https://github.com/hndrs/.github/blob/main/SECURITY.md).
+Keep sensitive details out of public issues and pull requests.
 
-## Pull Requests
+## Send a pull request
 
-Pull requests are, a great way to get your ideas into this repository.
+For a large change, consider opening an issue first so we can agree on the approach.
+Small fixes and documentation improvements are welcome directly.
 
-When deciding if I merge in a pull request I look at the following things:
+- Explain the problem and link any related issue.
+- Keep the change focused. Add a regression test for a bug fix when practical.
+- Describe how you checked the change and mention anything you couldn’t test.
+- Update the documentation or changelog if the project needs it.
 
-### Does it state intent
-
-You should be clear which problem you're trying to solve with your contribution.
-
-For example:
-
-> Add link to code of conduct in README.md
-
-Doesn't tell me anything about why you're doing that
-
-> Add link to code of conduct in README.md because users don't always look in the CONTRIBUTING.md
-
-Tells me the problem that you have found, and the pull request shows me the action you have taken to solve it.
-
-### Is it of good quality
-
-* There are no spelling mistakes
-* It reads well
-* For english language contributions: Has a good score on [Grammarly](grammarly.com)
-  or [Hemingway App](http://www.hemingwayapp.com/)
-
-### Does it follow the contributor covenant
-
-This repository has a [code of conduct](https://github.com/hndrs/.github/blob/main/CODE_OF_CONDUCT.md), This repository
-has a code of conduct, I will remove things that do not respect it.
+Please follow our [code of conduct](https://github.com/hndrs/.github/blob/main/CODE_OF_CONDUCT.md).
